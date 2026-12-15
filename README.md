@@ -2,7 +2,7 @@
 
 *Measuring gaps in defensive coverage when one opponent takes over from another*
 
-**Prepared by [Eliya Christopher Nandi](https://www.linkedin.com/in/eliyanandi/)**  PySport Analytics Cup 2.0 
+Prepared by **[Eliya Christopher Nandi](https://www.linkedin.com/in/eliyanandi/)**  PySport Analytics Cup 2.0 
 
 ## The question behind the title
 
