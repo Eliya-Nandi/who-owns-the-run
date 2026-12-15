@@ -1,6 +1,6 @@
 # Who Owns the Run?
 
-*Measuring gaps in defensive coverage when one opponent takes over from another*
+*Using football tracking data to measure how long attackers go without close defensive coverage*
 
 Prepared by **[Eliya Christopher Nandi](https://www.linkedin.com/in/eliyanandi/)**  | PySport Analytics Cup 2.0 
 
