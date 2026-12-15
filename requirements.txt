@@ -1,0 +1,9 @@
+imageio-ffmpeg==0.8.2
+ipython==9.19.1
+kloppy==3.19.1
+matplotlib==3.10.8
+mplsoccer==1.8.2
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.0
+ipykernel==7.4.0
